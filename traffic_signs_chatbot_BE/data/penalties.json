@@ -1,0 +1,242 @@
+{
+  "metadata": {
+    "source": "Nghị định 168/2024/NĐ-CP",
+    "effective_date": "2025-01-01",
+    "title": "Mức xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ",
+    "version": "1.1",
+    "deduction_rules": {
+      "Đ6.K16 (ô tô)": "a) K3.h,i; K4.a-đ,g; K5.a-e,g,i,k,n,o → 2đ | b) K5.h; K6; K7.b; K9.b,c,d → 4đ | c) K5.p; K7.a,c; K8 → 6đ | d) K9.a; K10; K11.đ → 10đ",
+      "Đ7.K13 (xe máy)": "a) K3.b; K5; K6.b,c,d; K7.a → 2đ | b) K4.đ; K6.a; K7.c,d,đ; K8.a → 4đ | c) K7.b; K9.c → 6đ | d) K8.b; K10 → 10đ"
+    }
+  },
+  "penalties": [
+    {
+      "id": "general_sign_violation",
+      "sign_codes": [],
+      "violation_type": "general",
+      "violation": "Không chấp hành hiệu lệnh, chỉ dẫn của biển báo hiệu, vạch kẻ đường",
+      "vehicles": {
+        "oto": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 1, Điểm a"},
+        "xe_may": {"fine_min": 200000, "fine_max": 400000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 1, Điểm a"}
+      }
+    },
+    {
+      "id": "wrong_way",
+      "sign_codes": ["P.102"],
+      "violation_type": "entry",
+      "violation": "Đi ngược chiều trên đường có biển Cấm đi ngược chiều",
+      "vehicles": {
+        "oto": {"fine_min": 18000000, "fine_max": 20000000, "license_points": 4, "additional": null, "reference": "Điều 6, Khoản 9, Điểm d → trừ điểm K16.b"},
+        "xe_may": {"fine_min": 4000000, "fine_max": 6000000, "license_points": 2, "additional": null, "reference": "Điều 7, Khoản 7, Điểm a → trừ điểm K13.a"}
+      }
+    },
+    {
+      "id": "reverse_wrong_way",
+      "sign_codes": ["P.102"],
+      "violation_type": "entry",
+      "violation": "Lùi xe trên đường có biển Cấm đi ngược chiều",
+      "vehicles": {
+        "oto": {"fine_min": 2000000, "fine_max": 3000000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 4, Điểm e (K4.e không nằm trong K16)"},
+        "xe_may": {"fine_min": 200000, "fine_max": 400000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 1, Điểm a"}
+      }
+    },
+    {
+      "id": "prohibited_road",
+      "sign_codes": ["P.101"],
+      "violation_type": "entry",
+      "violation": "Đi vào đường cấm",
+      "vehicles": {
+        "oto": {"fine_min": 4000000, "fine_max": 6000000, "license_points": 2, "additional": null, "reference": "Điều 6, Khoản 5, Điểm i → trừ điểm K16.a"},
+        "xe_may": {"fine_min": 2000000, "fine_max": 3000000, "license_points": 2, "additional": null, "reference": "Điều 7, Khoản 6, Điểm b → trừ điểm K13.a (K6.b,c,d)"}
+      }
+    },
+    {
+      "id": "prohibited_vehicle_entry",
+      "sign_codes": ["P.103a", "P.104", "P.105", "P.106a", "P.106b", "P.106c", "P.107", "P.107a", "P.107b", "P.108", "P.108a", "P.109", "P.110a", "P.110b", "P.111a", "P.111b", "P.112", "P.113", "P.114", "P.136", "P.137", "P.138", "P.139", "P.140"],
+      "violation_type": "entry",
+      "violation": "Đi vào đường có biển cấm đối với loại phương tiện đang điều khiển",
+      "vehicles": {
+        "oto": {"fine_min": 4000000, "fine_max": 6000000, "license_points": 2, "additional": null, "reference": "Điều 6, Khoản 5, Điểm i → trừ điểm K16.a"},
+        "xe_may": {"fine_min": 2000000, "fine_max": 3000000, "license_points": 2, "additional": null, "reference": "Điều 7, Khoản 6, Điểm b → trừ điểm K13.a (K6.b,c,d)"}
+      }
+    },
+    {
+      "id": "no_left_turn",
+      "sign_codes": ["P.123a", "P.124c", "P.103c"],
+      "violation_type": "turn",
+      "violation": "Rẽ trái tại nơi có biển cấm rẽ trái",
+      "vehicles": {
+        "oto": {"fine_min": 2000000, "fine_max": 3000000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 4, Điểm k (K4.k không nằm trong K16)"},
+        "xe_may": {"fine_min": 600000, "fine_max": 800000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 3, Điểm a (K3.a không nằm trong K13)"}
+      }
+    },
+    {
+      "id": "no_right_turn",
+      "sign_codes": ["P.123b", "P.124d", "P.103b"],
+      "violation_type": "turn",
+      "violation": "Rẽ phải tại nơi có biển cấm rẽ phải",
+      "vehicles": {
+        "oto": {"fine_min": 2000000, "fine_max": 3000000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 4, Điểm k (K4.k không nằm trong K16)"},
+        "xe_may": {"fine_min": 600000, "fine_max": 800000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 3, Điểm a (K3.a không nằm trong K13)"}
+      }
+    },
+    {
+      "id": "no_u_turn",
+      "sign_codes": ["P.124a", "P.124b", "P.124c", "P.124d"],
+      "violation_type": "turn",
+      "violation": "Quay đầu xe tại nơi có biển cấm quay đầu",
+      "vehicles": {
+        "oto": {"fine_min": 2000000, "fine_max": 3000000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 4, Điểm k (K4.k không nằm trong K16)"},
+        "xe_may": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 2, Điểm k (K2.k không nằm trong K13)"}
+      }
+    },
+    {
+      "id": "no_overtaking",
+      "sign_codes": ["P.125", "P.126"],
+      "violation_type": "overtaking",
+      "violation": "Vượt xe tại đoạn đường có biển cấm vượt",
+      "vehicles": {
+        "oto": {"fine_min": 4000000, "fine_max": 6000000, "license_points": 2, "additional": null, "reference": "Điều 6, Khoản 5, Điểm a → trừ điểm K16.a"},
+        "xe_may": {"fine_min": 800000, "fine_max": 1000000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 4, Điểm c (K4.c không nằm trong K13)"}
+      }
+    },
+    {
+      "id": "speed_over_5_10",
+      "sign_codes": ["P.127"],
+      "violation_type": "speed",
+      "violation": "Chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h",
+      "speed_over_min": 5,
+      "speed_over_max": 10,
+      "vehicles": {
+        "oto": {"fine_min": 800000, "fine_max": 1000000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 3, Điểm a (K3.a không nằm trong K16)"},
+        "xe_may": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 2, Điểm b (K2.b không nằm trong K13)"}
+      }
+    },
+    {
+      "id": "speed_over_10_20",
+      "sign_codes": ["P.127"],
+      "violation_type": "speed",
+      "violation": "Chạy quá tốc độ quy định từ 10 km/h đến 20 km/h",
+      "speed_over_min": 10,
+      "speed_over_max": 20,
+      "vehicles": {
+        "oto": {"fine_min": 4000000, "fine_max": 6000000, "license_points": 2, "additional": null, "reference": "Điều 6, Khoản 5, Điểm đ → trừ điểm K16.a"},
+        "xe_may": {"fine_min": 800000, "fine_max": 1000000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 4, Điểm a (K4.a không nằm trong K13)"}
+      }
+    },
+    {
+      "id": "speed_over_20_35",
+      "sign_codes": ["P.127"],
+      "violation_type": "speed",
+      "violation": "Chạy quá tốc độ quy định trên 20 km/h đến 35 km/h",
+      "speed_over_min": 20,
+      "speed_over_max": 35,
+      "vehicles": {
+        "oto": {"fine_min": 6000000, "fine_max": 8000000, "license_points": 4, "additional": null, "reference": "Điều 6, Khoản 6, Điểm a → trừ điểm K16.b (K6)"},
+        "xe_may": {"fine_min": 6000000, "fine_max": 8000000, "license_points": 4, "additional": null, "reference": "Điều 7, Khoản 8, Điểm a → trừ điểm K13.b"}
+      }
+    },
+    {
+      "id": "speed_over_35",
+      "sign_codes": ["P.127"],
+      "violation_type": "speed",
+      "violation": "Chạy quá tốc độ quy định trên 35 km/h",
+      "speed_over_min": 35,
+      "speed_over_max": null,
+      "vehicles": {
+        "oto": {"fine_min": 12000000, "fine_max": 14000000, "license_points": 6, "additional": null, "reference": "Điều 6, Khoản 7, Điểm a → trừ điểm K16.c"},
+        "xe_may": {"fine_min": 6000000, "fine_max": 8000000, "license_points": 4, "additional": null, "reference": "Điều 7, Khoản 8, Điểm a → trừ điểm K13.b"}
+      }
+    },
+    {
+      "id": "no_stop_stop",
+      "sign_codes": ["P.130"],
+      "violation_type": "parking",
+      "violation": "Dừng xe nơi có biển Cấm dừng xe và đỗ xe",
+      "vehicles": {
+        "oto": {"fine_min": 600000, "fine_max": 800000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 2, Điểm đ"},
+        "xe_may": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 2, Điểm e"}
+      }
+    },
+    {
+      "id": "no_stop_park",
+      "sign_codes": ["P.130"],
+      "violation_type": "parking",
+      "violation": "Đỗ xe nơi có biển Cấm dừng xe và đỗ xe",
+      "vehicles": {
+        "oto": {"fine_min": 800000, "fine_max": 1000000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 3, Điểm e"},
+        "xe_may": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 2, Điểm e"}
+      }
+    },
+    {
+      "id": "no_parking",
+      "sign_codes": ["P.131a", "P.131b", "P.131c"],
+      "violation_type": "parking",
+      "violation": "Đỗ xe nơi có biển Cấm đỗ xe",
+      "vehicles": {
+        "oto": {"fine_min": 800000, "fine_max": 1000000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 3, Điểm e"},
+        "xe_may": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 2, Điểm e"}
+      }
+    },
+    {
+      "id": "no_horn",
+      "sign_codes": ["P.128"],
+      "violation_type": "general",
+      "violation": "Sử dụng còi tại nơi có biển Cấm sử dụng còi",
+      "vehicles": {
+        "oto": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 1, Điểm đ"},
+        "xe_may": {"fine_min": 200000, "fine_max": 400000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 1, Điểm i"}
+      }
+    },
+    {
+      "id": "min_distance",
+      "sign_codes": ["P.121"],
+      "violation_type": "distance",
+      "violation": "Không giữ khoảng cách theo quy định của biển Cự ly tối thiểu giữa hai xe",
+      "vehicles": {
+        "oto": {"fine_min": 2000000, "fine_max": 3000000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 4, Điểm l (K4.l không nằm trong K16)"},
+        "xe_may": {"fine_min": 600000, "fine_max": 800000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 3, Điểm i (K3.i không nằm trong K13)"}
+      }
+    },
+    {
+      "id": "height_limit",
+      "sign_codes": ["P.117"],
+      "violation_type": "dimension",
+      "violation": "Điều khiển xe vi phạm quy định hạn chế chiều cao",
+      "vehicles": {
+        "oto": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 1, Điểm a"},
+        "xe_may": {"fine_min": 200000, "fine_max": 400000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 1, Điểm a"}
+      }
+    },
+    {
+      "id": "weight_limit",
+      "sign_codes": ["P.115", "P.116"],
+      "violation_type": "dimension",
+      "violation": "Điều khiển xe vi phạm quy định hạn chế trọng tải",
+      "vehicles": {
+        "oto": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 1, Điểm a"},
+        "xe_may": {"fine_min": 200000, "fine_max": 400000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 1, Điểm a"}
+      }
+    },
+    {
+      "id": "width_length_limit",
+      "sign_codes": ["P.118", "P.119", "P.120"],
+      "violation_type": "dimension",
+      "violation": "Điều khiển xe vi phạm quy định hạn chế chiều ngang hoặc chiều dài",
+      "vehicles": {
+        "oto": {"fine_min": 400000, "fine_max": 600000, "license_points": 0, "additional": null, "reference": "Điều 6, Khoản 1, Điểm a"},
+        "xe_may": {"fine_min": 200000, "fine_max": 400000, "license_points": 0, "additional": null, "reference": "Điều 7, Khoản 1, Điểm a"}
+      }
+    },
+    {
+      "id": "red_light",
+      "sign_codes": [],
+      "violation_type": "signal",
+      "violation": "Không chấp hành hiệu lệnh đèn tín hiệu giao thông (vượt đèn đỏ)",
+      "vehicles": {
+        "oto": {"fine_min": 18000000, "fine_max": 20000000, "license_points": 4, "additional": null, "reference": "Điều 6, Khoản 9, Điểm b → trừ điểm K16.b"},
+        "xe_may": {"fine_min": 4000000, "fine_max": 6000000, "license_points": 4, "additional": null, "reference": "Điều 7, Khoản 7, Điểm c → trừ điểm K13.b"}
+      }
+    }
+  ]
+}
